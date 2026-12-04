@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Arthai">
+  <rect width="160" height="160" rx="32" fill="#1C1D4F"/>
+  <g transform="translate(36 22) scale(0.733)">
+    <path d="M12 154 V62 A48 48 0 0 1 108 62 V154" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+    <path d="M60 72 Q62.5 89.5 78 92 Q62.5 94.5 60 112 Q57.5 94.5 42 92 Q57.5 89.5 60 72 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

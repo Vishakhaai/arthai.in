@@ -1,0 +1,56 @@
+/* Arthai waitlist page. Tokens from docs/brand/design-system/project/tokens.json. */
+:root {
+  --navy: #1C1D4F; --gold: #F5A623; --brand: #1C1D4F;
+  --surface: #FFFFFF; --surface-raised: #F6F6FA; --gold-tint: #FEF3DE;
+  --ink: #16173A; --ink-muted: #5B5D7A; --line: #E2E3EE; --good: #1D7A4C; --bad: #C0392F;
+  --display: Montserrat, "Segoe UI", Arial, sans-serif;
+  --sans: Inter, "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--surface); color: var(--ink); font: 400 15px/22px var(--sans); }
+a { color: var(--brand); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.top { padding-top: 24px; padding-bottom: 8px; }
+.logo { display: block; height: 48px; width: auto; }
+
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: start; padding: 40px 0 64px; }
+.eyebrow { margin: 0 0 12px; color: var(--ink-muted); font: 600 13px/18px var(--sans); text-transform: uppercase; letter-spacing: .04em; }
+h1 { margin: 0 0 16px; font: 700 40px/46px var(--display); color: var(--navy); letter-spacing: -.5px; }
+h2 { margin: 0 0 4px; font: 700 22px/28px var(--display); color: var(--navy); }
+.lead { margin: 0 0 24px; font-size: 17px; line-height: 26px; }
+.points { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+.points li { position: relative; padding-left: 26px; }
+.points li::before { content: ""; position: absolute; left: 0; top: 4px; width: 12px; height: 14px; border: 3px solid var(--navy); border-bottom: 0; border-radius: 8px 8px 0 0; }
+.muted { margin: 0 0 20px; color: var(--ink-muted); }
+
+.card { background: var(--surface-raised); border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 6px; font: 600 13px/18px var(--sans); }
+.opt { font-weight: 400; color: var(--ink-muted); }
+input, select { width: 100%; font: 400 15px/22px var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; }
+input:focus, select:focus { outline: 2px solid var(--navy); outline-offset: 1px; border-color: var(--navy); }
+.check { grid-template-columns: auto 1fr; align-items: start; gap: 10px; font-weight: 400; color: var(--ink-muted); }
+.check input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--navy); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+button { font: 600 15px/22px var(--sans); color: #fff; background: var(--navy); border: 0; border-radius: 10px; padding: 12px 20px; cursor: pointer; }
+button:hover { background: #2B2C6B; }
+button:disabled { opacity: .6; cursor: progress; }
+.status { margin: 0; min-height: 22px; }
+.status.ok { color: var(--good); font-weight: 600; }
+.status.err { color: var(--bad); }
+.done { background: var(--gold-tint); border-radius: 10px; padding: 20px; }
+.done h2 { margin-bottom: 8px; }
+
+.foot { display: flex; gap: 14px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 24px; padding-bottom: 40px; color: var(--ink-muted); font-size: 13px; line-height: 20px; }
+.foot p { margin: 0 0 4px; }
+
+.doc { max-width: 720px; padding-top: 24px; padding-bottom: 48px; }
+.doc h1 { font-size: 32px; line-height: 38px; }
+.doc h2 { margin-top: 28px; font-size: 18px; }
+
+@media (max-width: 840px) {
+  .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 24px; }
+  h1 { font-size: 30px; line-height: 36px; }
+  .card { padding: 20px; }
+}
